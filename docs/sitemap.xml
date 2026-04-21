@@ -1,17 +1,1 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://alexhartman.github.io/</loc>
-  </url><url>
-    <loc>https://alexhartman.github.io/categories/</loc>
-  </url><url>
-    <loc>https://alexhartman.github.io/my-projects/</loc>
-  </url><url>
-    <loc>https://alexhartman.github.io/tags/</loc>
-  </url><url>
-    <loc>https://alexhartman.github.io/my-teaching/</loc>
-  </url><url>
-    <loc>https://alexhartman.github.io/my-research/</loc>
-  </url>
-</urlset>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url><loc>https://alexhartman.github.io/</loc></url><url><loc>https://alexhartman.github.io/categories/</loc></url><url><loc>https://alexhartman.github.io/my-projects/</loc></url><url><loc>https://alexhartman.github.io/tags/</loc></url><url><loc>https://alexhartman.github.io/my-teaching/</loc></url><url><loc>https://alexhartman.github.io/my-research/</loc></url></urlset>

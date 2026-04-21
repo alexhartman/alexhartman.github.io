@@ -1,7 +1,8 @@
-baseURL = 'https://yiran-yang.github.io/alex-hartman-working/'
+baseURL = 'https://alexhartman.github.io/'
 languageCode = 'en-uk'
 title = ''
 theme = 'hugo-resume'
+publishDir = 'docs'
 
 [params]
 

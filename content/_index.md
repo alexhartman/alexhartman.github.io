@@ -5,7 +5,7 @@ draft: false
 ![About banner](/img/about/planeview.jpg)
 
 
-My name is Alexandra Hartman. I am a Professor of Political Science and Public Policy at **[University College London (UCL)](https://www.ucl.ac.uk/social-historical-sciences/political-science)** and a Co-Director of the **[UCL Policy Lab](https://www.ucl.ac.uk/policy-lab/)**. 
+My name is Alexandra Hartman. I am a Professor of Political Science at **[University College London (UCL)](https://www.ucl.ac.uk/social-historical-sciences/political-science)** and Academic Co-Director of the **[UCL Policy Lab](https://www.ucl.ac.uk/policy-lab/)**.
 
 I am a faculty affiliate of the **[Immigration Policy Lab](https://immigrationlab.org)** and **[EGAP](https://egap.org)**.
 
@@ -20,7 +20,7 @@ Journal of Political Science*, *The Journal of Peace Research*, and *The
 American Political Science Review*.
 
 
-[Please find a recent CV here](/cv/Hartman_CV_2025.pdf) and check out some of my projects below and on the project page. 
+[Please find a recent CV here](/cv/Hartman_CV_2026_apr.pdf) and check out some of my projects below and on the project page. 
 
 {{< projects-grid cols="2" >}}
 

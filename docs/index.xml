@@ -1,32 +1,113 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>About Me on </title>
-    <link>https://alexhartman.github.io/</link>
-    <description>Recent content in About Me on </description>
-    <generator>Hugo</generator>
-    <language>en-uk</language>
-    <atom:link href="https://alexhartman.github.io/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Projects</title>
-      <link>https://alexhartman.github.io/my-projects/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://alexhartman.github.io/my-projects/</guid>
-      <description>&lt;div class=&#34;projects-grid cols-2&#34;&gt;&#xA;  &#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;a href=&#34;https://projectrg.org/project/lbr-pes/&#34;&gt;&#xA;    &lt;img src=&#34;https://alexhartman.github.io/img/projects/liberia_ties.jpg&#34; alt=&#34;Liberia ties&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&#xA;  &lt;h3 class=&#34;project-title&#34;&gt;Targeting Payments for Ecosystem Services (TIES)&lt;/h3&gt;&#xA;  &lt;div class=&#34;project-body&#34;&gt;&#xA;    Randomised Evaluation. Studying the impact of payments for ecosystem services in Liberia.&#xA;&lt;em&gt;More info:&lt;/em&gt; &lt;a href=&#34;https://projectrg.org/project/lbr-pes/&#34;&gt;PRG Brief&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;a href=&#34;https://www.elrha.org/resource/policy-brief-strengthening-social-cohesion-through-psychosocial-interventions-in-conflict-affected-myanmar&#34;&gt;&#xA;    &lt;img src=&#34;https://alexhartman.github.io/img/projects/myanmar_mhpss.jpg&#34; alt=&#34;Myanmar info&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&#xA;  &lt;h3 class=&#34;project-title&#34;&gt;Psychosocial Support for Conflict-Affected Communities in Myanmar&lt;/h3&gt;&#xA;  &lt;div class=&#34;project-body&#34;&gt;&#xA;    Randomised Evaluation. Studying the impacts of psychosocial skills in conflict-affected communities in Myanmar.&#xA;&lt;em&gt;More info:&lt;/em&gt; &lt;a href=&#34;https://www.elrha.org/resource/policy-brief-strengthening-social-cohesion-through-psychosocial-interventions-in-conflict-affected-myanmar&#34;&gt;ELRHA&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;a href=&#34;https://poverty-action.org/protecting-against-exploitation-asylum-seekers-and-refugees-impact-information-provision-greece&#34;&gt;&#xA;    &lt;img src=&#34;https://alexhartman.github.io/img/projects/greece_camp.jpg&#34; alt=&#34;Greece info&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&#xA;  &lt;h3 class=&#34;project-title&#34;&gt;Legal Information for Refugees and Asylum Seekers in Greece&lt;/h3&gt;&#xA;  &lt;div class=&#34;project-body&#34;&gt;&#xA;    Randomised Evaluation. Studying the impacts of providing legal information and empowerment to refugees and asylum seekers in Greece.&#xA;&lt;em&gt;More info:&lt;/em&gt; &lt;a href=&#34;https://data.unhcr.org/en/documents/details/106568&#34;&gt;UNHCR Report&lt;/a&gt; · &lt;a href=&#34;https://immigrationlab.org/content/uploads/2024/01/IPL-Home-For-Good-ResearchBrief-2023.pdf&#34;&gt;IPL Brief&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;a href=&#34;https://poverty-action.org/norms-and-institutions-post-conflict-setting-fostering-inclusive-property-rights-cote-divoire&#34;&gt;&#xA;    &lt;img src=&#34;https://alexhartman.github.io/img/projects/women_land.jpg&#34; alt=&#34;Women land&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&#xA;  &lt;h3 class=&#34;project-title&#34;&gt;Land Rights and Disputes in Côte d’Ivoire&lt;/h3&gt;&#xA;  &lt;div class=&#34;project-body&#34;&gt;&#xA;    Randomised Evaluation. Studying interventions aimed at reducing land conflict and improving bargaining power for women.&#xA;&lt;em&gt;More info:&lt;/em&gt; &lt;a href=&#34;https://poverty-action.org/sites/default/files/2025-01/What-s-Mine-is-Yours-Pilot-Evidence-from-a-Randomized-Impact-Evaluation-on-Property-Rights-and-Women-s-Empowerment-in-Cote-d-Ivoire.pdf&#34;&gt;Concept Note&lt;/a&gt; · &lt;a href=&#34;https://poverty-action.org/norms-and-institutions-post-conflict-setting-fostering-inclusive-property-rights-cote-divoire&#34;&gt;Peace and Recovery Website&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;a href=&#34;https://egap.org/project/monitoring-and-managing-forest-resources-in-liberia/&#34;&gt;&#xA;    &lt;img src=&#34;https://alexhartman.github.io/img/projects/liberia_cm.jpg&#34; alt=&#34;Liberia cm training&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&#xA;  &lt;h3 class=&#34;project-title&#34;&gt;Monitoring and Managing Forest Resources in Liberia&lt;/h3&gt;&#xA;  &lt;div class=&#34;project-body&#34;&gt;&#xA;    Randomised Evaluation. Studying how community monitoring affects forest management and accountability in resource governance.&#xA;&lt;em&gt;More info:&lt;/em&gt; &lt;a href=&#34;https://egap.org/project/monitoring-and-managing-forest-resources-in-liberia/&#34;&gt;EGAP Brief&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;a href=&#34;https://www.poverty-action.org/study/predicting-local-violence-liberia&#34;&gt;&#xA;    &lt;img src=&#34;https://alexhartman.github.io/img/projects/liberia_predict.jpg&#34; alt=&#34;Liberia airport&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&#xA;  &lt;h3 class=&#34;project-title&#34;&gt;Predicting Local Violence in Liberia&lt;/h3&gt;&#xA;  &lt;div class=&#34;project-body&#34;&gt;&#xA;    Predictive Model. Developing early-warning tools to predict and prevent local-level political violence.&#xA;&lt;em&gt;More info:&lt;/em&gt; &lt;a href=&#34;https://www.poverty-action.org/study/predicting-local-violence-liberia&#34;&gt;IPA Website&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;project-card&#34;&gt;&#xA;  &lt;a href=&#34;https://www.poverty-action.org/study/peace-education-rural-liberia&#34;&gt;&#xA;    &lt;img src=&#34;https://alexhartman.github.io/img/projects/peace_core.jpg&#34; alt=&#34;Liberia billboard&#34;&gt;&#xA;  &lt;/a&gt;&#xA;&#xA;  &lt;h3 class=&#34;project-title&#34;&gt;Alternative Dispute Resolution in Liberia&lt;/h3&gt;&#xA;  &lt;div class=&#34;project-body&#34;&gt;&#xA;    Randomised Evaluation. Using alternative dispute resolution training to resolve property disputes&#xA;and associated violence.&#xA;&lt;em&gt;More info:&lt;/em&gt; &lt;a href=&#34;https://www.poverty-action.org/study/peace-education-rural-liberia&#34;&gt;IPA Website&lt;/a&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;em&gt;Photo credit: “Legal Information for Refugees and Asylum Seekers in Greece” image © Marine Casalis, used with permission.&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Teaching</title>
-      <link>https://alexhartman.github.io/my-teaching/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://alexhartman.github.io/my-teaching/</guid>
-      <description>&lt;h1&gt;&lt;/h1&gt;&#xA;&lt;h2&gt;&lt;/h2&gt;&#xA;&lt;h4 id=&#34;i-teach-the-following-courses-at-ucl&#34;&gt;I teach the following courses at UCL:&lt;/h4&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://www.ucl.ac.uk/module-catalogue/modules/qualitative-research-methods-POLS0031&#34;&gt;POLS0031&lt;/a&gt;&lt;/strong&gt;: Qualitative Research Methods&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;POLS0080&lt;/strong&gt;: Political Economy of Migration / Migration, Politics and Policy&lt;/p&gt;&#xA;&lt;p&gt;I have also taught classes on research design, experiments, and field research at undergraduate, graduate, PhD and professional levels.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Writing</title>
-      <link>https://alexhartman.github.io/my-research/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://alexhartman.github.io/my-research/</guid>
-      <description>&lt;p&gt; &lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;h2 id=&#34;working-papers&#34;&gt;Working Papers&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;Information on the Move? An Experiment on Supporting Forcibly Displaced People in Greece&lt;/em&gt; with Marine Casalis, Dominik Hangartner and Rodrigo Sanchez-Sienra&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Property Rights and Post-Conflict Recovery: Theory and Evidence from IDP Return Movements in Iraq&lt;/em&gt; with Sigrid Weber&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Asylum Granted: The Social and Economic Effects of Attaining Refugees Status&lt;/em&gt; with Marine Casalis, Dominik Hangartner, Joe Kendall and Rodrigo Sanchez-Sienra&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;The Politics of State Supply: Legal Identity in Post-Conflict Societies&lt;/em&gt; with Sigrid Weber and Ala’ Alrababa’h&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>About Me on</title><link>https://alexhartman.github.io/</link><description>Recent content in About Me on</description><generator>Hugo</generator><language>en-uk</language><atom:link href="https://alexhartman.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Projects</title><link>https://alexhartman.github.io/my-projects/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://alexhartman.github.io/my-projects/</guid><description>&lt;div class="projects-grid cols-2"&gt;
+
+
+&lt;div class="project-card"&gt;
+ &lt;a href="https://projectrg.org/project/lbr-pes/"&gt;
+ &lt;img src="https://alexhartman.github.io/img/projects/liberia_ties.jpg" alt="Liberia ties"&gt;
+ &lt;/a&gt;
+
+ &lt;h3 class="project-title"&gt;Targeting Payments for Ecosystem Services (TIES)&lt;/h3&gt;
+ &lt;div class="project-body"&gt;
+ Randomised Evaluation. Studying the impact of payments for ecosystem services in Liberia.
+&lt;em&gt;More info:&lt;/em&gt; &lt;a href="https://projectrg.org/project/lbr-pes/"&gt;PRG Brief&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="project-card"&gt;
+ &lt;a href="https://www.elrha.org/resource/policy-brief-strengthening-social-cohesion-through-psychosocial-interventions-in-conflict-affected-myanmar"&gt;
+ &lt;img src="https://alexhartman.github.io/img/projects/myanmar_mhpss.jpg" alt="Myanmar info"&gt;
+ &lt;/a&gt;
+
+ &lt;h3 class="project-title"&gt;Psychosocial Support for Conflict-Affected Communities in Myanmar&lt;/h3&gt;
+ &lt;div class="project-body"&gt;
+ Randomised Evaluation. Studying the impacts of psychosocial skills in conflict-affected communities in Myanmar.
+&lt;em&gt;More info:&lt;/em&gt; &lt;a href="https://www.elrha.org/resource/policy-brief-strengthening-social-cohesion-through-psychosocial-interventions-in-conflict-affected-myanmar"&gt;ELRHA&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="project-card"&gt;
+ &lt;a href="https://poverty-action.org/protecting-against-exploitation-asylum-seekers-and-refugees-impact-information-provision-greece"&gt;
+ &lt;img src="https://alexhartman.github.io/img/projects/greece_camp.jpg" alt="Greece info"&gt;
+ &lt;/a&gt;
+
+ &lt;h3 class="project-title"&gt;Legal Information for Refugees and Asylum Seekers in Greece&lt;/h3&gt;
+ &lt;div class="project-body"&gt;
+ Randomised Evaluation. Studying the impacts of providing legal information and empowerment to refugees and asylum seekers in Greece.
+&lt;em&gt;More info:&lt;/em&gt; &lt;a href="https://data.unhcr.org/en/documents/details/106568"&gt;UNHCR Report&lt;/a&gt; · &lt;a href="https://immigrationlab.org/content/uploads/2024/01/IPL-Home-For-Good-ResearchBrief-2023.pdf"&gt;IPL Brief&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="project-card"&gt;
+ &lt;a href="https://poverty-action.org/norms-and-institutions-post-conflict-setting-fostering-inclusive-property-rights-cote-divoire"&gt;
+ &lt;img src="https://alexhartman.github.io/img/projects/women_land.jpg" alt="Women land"&gt;
+ &lt;/a&gt;
+
+ &lt;h3 class="project-title"&gt;Land Rights and Disputes in Côte d’Ivoire&lt;/h3&gt;
+ &lt;div class="project-body"&gt;
+ Randomised Evaluation. Studying interventions aimed at reducing land conflict and improving bargaining power for women.
+&lt;em&gt;More info:&lt;/em&gt; &lt;a href="https://poverty-action.org/sites/default/files/2025-01/What-s-Mine-is-Yours-Pilot-Evidence-from-a-Randomized-Impact-Evaluation-on-Property-Rights-and-Women-s-Empowerment-in-Cote-d-Ivoire.pdf"&gt;Concept Note&lt;/a&gt; · &lt;a href="https://poverty-action.org/norms-and-institutions-post-conflict-setting-fostering-inclusive-property-rights-cote-divoire"&gt;Peace and Recovery Website&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="project-card"&gt;
+ &lt;a href="https://egap.org/project/monitoring-and-managing-forest-resources-in-liberia/"&gt;
+ &lt;img src="https://alexhartman.github.io/img/projects/liberia_cm.jpg" alt="Liberia cm training"&gt;
+ &lt;/a&gt;
+
+ &lt;h3 class="project-title"&gt;Monitoring and Managing Forest Resources in Liberia&lt;/h3&gt;
+ &lt;div class="project-body"&gt;
+ Randomised Evaluation. Studying how community monitoring affects forest management and accountability in resource governance.
+&lt;em&gt;More info:&lt;/em&gt; &lt;a href="https://egap.org/project/monitoring-and-managing-forest-resources-in-liberia/"&gt;EGAP Brief&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="project-card"&gt;
+ &lt;a href="https://www.poverty-action.org/study/predicting-local-violence-liberia"&gt;
+ &lt;img src="https://alexhartman.github.io/img/projects/liberia_predict.jpg" alt="Liberia airport"&gt;
+ &lt;/a&gt;
+
+ &lt;h3 class="project-title"&gt;Predicting Local Violence in Liberia&lt;/h3&gt;
+ &lt;div class="project-body"&gt;
+ Predictive Model. Developing early-warning tools to predict and prevent local-level political violence.
+&lt;em&gt;More info:&lt;/em&gt; &lt;a href="https://www.poverty-action.org/study/predicting-local-violence-liberia"&gt;IPA Website&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="project-card"&gt;
+ &lt;a href="https://www.poverty-action.org/study/peace-education-rural-liberia"&gt;
+ &lt;img src="https://alexhartman.github.io/img/projects/peace_core.jpg" alt="Liberia billboard"&gt;
+ &lt;/a&gt;
+
+ &lt;h3 class="project-title"&gt;Alternative Dispute Resolution in Liberia&lt;/h3&gt;
+ &lt;div class="project-body"&gt;
+ Randomised Evaluation. Using alternative dispute resolution training to resolve property disputes
+and associated violence.
+&lt;em&gt;More info:&lt;/em&gt; &lt;a href="https://www.poverty-action.org/study/peace-education-rural-liberia"&gt;IPA Website&lt;/a&gt;
+ &lt;/div&gt;
+&lt;/div&gt;
+
+
+
+
+
+
+&lt;/div&gt;
+
+&lt;hr&gt;
+&lt;p&gt;&lt;em&gt;Photo credit: “Legal Information for Refugees and Asylum Seekers in Greece” image © Marine Casalis, used with permission.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Teaching</title><link>https://alexhartman.github.io/my-teaching/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://alexhartman.github.io/my-teaching/</guid><description>&lt;h1&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;h4 id="i-teach-the-following-courses-at-ucl"&gt;I teach the following courses at UCL:&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.ucl.ac.uk/module-catalogue/modules/qualitative-research-methods-POLS0031"&gt;POLS0031&lt;/a&gt;&lt;/strong&gt;: Qualitative Research Methods&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;POLS0080&lt;/strong&gt;: Political Economy of Migration / Migration, Politics and Policy&lt;/p&gt;
+&lt;p&gt;I have also taught classes on research design, experiments, and field research at undergraduate, graduate, PhD and professional levels.&lt;/p&gt;</description></item><item><title>Writing</title><link>https://alexhartman.github.io/my-research/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://alexhartman.github.io/my-research/</guid><description>&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;h2 id="working-papers"&gt;Working Papers&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Information on the Move? An Experiment on Supporting Forcibly Displaced People in Greece&lt;/em&gt; with Marine Casalis, Dominik Hangartner and Rodrigo Sanchez-Sienra — &lt;em&gt;R&amp;amp;R, British Journal of Political Science&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Property Rights and Post-Conflict Recovery: Theory and Evidence from IDP Return Movements in Iraq&lt;/em&gt; with Sigrid Weber — &lt;em&gt;R&amp;amp;R, International Studies Quarterly&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Asylum Granted: The Social and Economic Effects of Obtaining Refugee Status&lt;/em&gt; with Marine Casalis, Dominik Hangartner, Joe Kendall and Rodrigo Sanchez-Sienra — &lt;em&gt;R&amp;amp;R, World Development&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

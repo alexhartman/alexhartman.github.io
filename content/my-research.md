@@ -10,24 +10,26 @@ draft: false
 
 ## Working Papers
 
-*Information on the Move? An Experiment on Supporting Forcibly Displaced People in Greece* with Marine Casalis, Dominik Hangartner and Rodrigo Sanchez-Sienra
+*Information on the Move? An Experiment on Supporting Forcibly Displaced People in Greece* with Marine Casalis, Dominik Hangartner and Rodrigo Sanchez-Sienra — *R&R, British Journal of Political Science*
 
-*Property Rights and Post-Conflict Recovery: Theory and Evidence from IDP Return Movements in Iraq* with Sigrid Weber
+*Property Rights and Post-Conflict Recovery: Theory and Evidence from IDP Return Movements in Iraq* with Sigrid Weber — *R&R, International Studies Quarterly*
 
-*Asylum Granted: The Social and Economic Effects of Attaining Refugees Status* with Marine Casalis, Dominik Hangartner, Joe Kendall and Rodrigo Sanchez-Sienra
+*Asylum Granted: The Social and Economic Effects of Obtaining Refugee Status* with Marine Casalis, Dominik Hangartner, Joe Kendall and Rodrigo Sanchez-Sienra — *R&R, World Development*
 
-*The Politics of State Supply: Legal Identity in Post-Conflict Societies* with Sigrid Weber and Ala’ Alrababa’h
+*More Than Minimal Framing Effects on Salient Issues: Evidence from Immigration Policy* with Moritz Marbach and Judith Spirig — *Under Review*
+
+*Can Mental Health Programs Have Social Externalities? Experimental Evidence from Myanmar* with Jonathan Weigel and Nicolas Cerkez — *Under Review*
 
 
 
 ## Selected Research
 
 **Interest-based Negotiation over Natural Resources** With Darin Christensen, Cyrus Samii and
-Alessandro Toppeta - *Journal of the European Economic Association, forthcoming*
+Alessandro Toppeta — *Journal of the European Economic Association, 2025* **[LINK](https://academic.oup.com/jeea/advance-article/doi/10.1093/jeea/jvaf047/8305931)** · **[VoxDev](https://voxdev.org/topic/agriculture/fostering-negotiation-skills-land-and-forest-agreements)**
 
 
 **Institutions as Perpetrators: Power and Political Violence in Responses to Rape** with
-Milli Lake - *Perspectives on Politics, forthcoming*
+Milli Lake — *Perspectives on Politics, 2025* **[LINK](https://doi.org/10.1017/S1537592725101953)**
 
 
 **A Field of Her Own? Property Rights and Women’s Agency in Myanmar**  
@@ -60,7 +62,7 @@ With Ben Morse and Sigrid Weber — *Journal of Conflict Resolution, 2021* **[LI
 
 **Engineering Informal Institutions: Long Run Impacts of Alternative 
 Dispute Resolution on Violence and Property Rights in Liberia**  
-With Christopher Blattman and Robert Blair — *Journal of Politics, 2020*
+With Christopher Blattman and Robert Blair — *Journal of Politics, 2020* **[LINK](https://discovery.ucl.ac.uk/id/eprint/10086425/)**
 
 
 **Wartime Violence, Empathy, and Altruism: Evidence from the Ivorian 
@@ -70,7 +72,7 @@ With Benjamin Morse — *British Journal of Political Science, 2018: 1–25* **[
 
 **Predicting Local-level Violence**  
 With Robert Blair and Christopher Blattman — *Journal of Peace Research, 
-52(4), 2017: 298–312* **[LINK](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2497153)**
+54(2), 2017: 298–312* **[LINK](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2497153)**
 
 
 **How to Promote Order and Property Rights under Weak Rule of Law? An 
