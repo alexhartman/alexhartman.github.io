@@ -38,8 +38,8 @@ Politics, 88(1), 2026* **[LINK](https://www.journals.uchicago.edu/doi/10.1086/73
 Milli Lake — *Perspectives on Politics, 2025* **[LINK](https://doi.org/10.1017/S1537592725101953)**
 
 
-**Citizen Monitoring Promotes Informed and Inclusive Governance of 
-Community Forests in Liberia**  
+**Citizen Monitoring Promotes Informed and Inclusive Forest 
+Governance in Liberia**  
 With Darin Christensen and Cyrus Samii — *Proceedings of the National 
 Academy of Sciences – PNAS, 2021* **[LINK](https://www.pnas.org/doi/10.1073/pnas.2015169118)**
 
@@ -66,12 +66,12 @@ Dispute Resolution on Violence and Property Rights in Liberia**
 With Christopher Blattman and Robert Blair — *Journal of Politics, 2020* **[LINK](https://discovery.ucl.ac.uk/id/eprint/10086425/)**
 
 
-**Wartime Violence, Empathy, and Altruism: Evidence from the Ivorian 
+**Violence, Empathy and Altruism: Evidence from the Ivorian 
 Refugee Crisis in Liberia** 
 With Benjamin Morse — *British Journal of Political Science, 2018: 1–25* **[LINK](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/violence-empathy-and-altruism-evidence-from-the-ivorian-refugee-crisis-in-liberia/11B4279146383F574AC7E071EA31EC25)**  
 
 
-**Predicting Local-level Violence**  
+**Predicting Local Violence: Evidence from a Panel Survey in Liberia**  
 With Robert Blair and Christopher Blattman — *Journal of Peace Research, 
 54(2), 2017: 298–312* **[LINK](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2497153)**
 
