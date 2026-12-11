@@ -14,27 +14,28 @@ draft: false
 
 *Property Rights and Post-Conflict Recovery: Theory and Evidence from IDP Return Movements in Iraq* with Sigrid Weber — *R&R, International Studies Quarterly*
 
-*Asylum Granted: The Social and Economic Effects of Obtaining Refugee Status* with Marine Casalis, Dominik Hangartner, Joe Kendall and Rodrigo Sanchez-Sienra — *R&R, World Development*
-
 *More Than Minimal Framing Effects on Salient Issues: Evidence from Immigration Policy* with Moritz Marbach and Judith Spirig — *Under Review*
 
-*Can Mental Health Programs Have Social Externalities? Experimental Evidence from Myanmar* with Jonathan Weigel and Nicolas Cerkez — *Under Review*
+*Can Mental Health Programs Have Social Externalities? Experimental Evidence from Myanmar* with Jonathan Weigel and Nicolas Cerkez — *Conditionally Accepted, Journal of Development Economics*
 
 
 
 ## Selected Research
 
-**Interest-based Negotiation over Natural Resources** With Darin Christensen, Cyrus Samii and
-Alessandro Toppeta — *Journal of the European Economic Association, 2025* **[LINK](https://academic.oup.com/jeea/advance-article/doi/10.1093/jeea/jvaf047/8305931)** · **[VoxDev](https://voxdev.org/topic/agriculture/fostering-negotiation-skills-land-and-forest-agreements)**
+**Asylum Granted: The Integration and Well-Being Benefits of Obtaining Refugee Status** With Marine Casalis, Dominik Hangartner, Joe Kendall and Rodrigo Sanchez-Sienra — *World Development, 210, 2026* **[LINK](https://doi.org/10.1016/j.worlddev.2026.107603)**
+
+
+**Interest-Based Negotiation over Natural Resources: Experimental Evidence from Liberia** With Darin Christensen, Cyrus Samii and
+Alessandro Toppeta — *Journal of the European Economic Association, 24(3), 2026* **[LINK](https://academic.oup.com/jeea/advance-article/doi/10.1093/jeea/jvaf047/8305931)** · **[VoxDev](https://voxdev.org/topic/agriculture/fostering-negotiation-skills-land-and-forest-agreements)**
+
+
+**A Field of Her Own: Property Rights and Women’s Agency in Myanmar**  
+With Edmund Malesky, Lakshmi Iyer, and Alexander Fertig — *Journal of 
+Politics, 88(1), 2026* **[LINK](https://www.journals.uchicago.edu/doi/10.1086/734236)**
 
 
 **Institutions as Perpetrators: Power and Political Violence in Responses to Rape** with
 Milli Lake — *Perspectives on Politics, 2025* **[LINK](https://doi.org/10.1017/S1537592725101953)**
-
-
-**A Field of Her Own? Property Rights and Women’s Agency in Myanmar**  
-With Edmund Malesky, Lakshmi Iyer, and Alexander Fertig — *Journal of 
-Politics, 2025* **[LINK](https://www.journals.uchicago.edu/doi/10.1086/734236)**
 
 
 **Citizen Monitoring Promotes Informed and Inclusive Governance of 

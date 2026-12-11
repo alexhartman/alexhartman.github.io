@@ -5,9 +5,9 @@ draft: false
 ![About banner](/img/about/planeview.jpg)
 
 
-My name is Alexandra Hartman. I am a Professor of Political Science at **[University College London (UCL)](https://www.ucl.ac.uk/social-historical-sciences/political-science)** and Academic Co-Director of the **[UCL Policy Lab](https://www.ucl.ac.uk/policy-lab/)**.
+My name is Alexandra Hartman. I am a Professor of Political Science at **[University College London (UCL)](https://www.ucl.ac.uk/social-historical-sciences/political-science)** and Co-Director of the **[UCL Policy Lab](https://www.ucl.ac.uk/policy-lab/)**.
 
-I am a faculty affiliate of the **[Immigration Policy Lab](https://immigrationlab.org)** and **[EGAP](https://egap.org)**.
+I am a faculty affiliate of the **[Immigration Policy Lab](https://immigrationlab.org)** and a board member of **[EGAP](https://egap.org)**.
 
 I use RCTs, micro-level data, and in-depth field research to study the relationship between marginalised social groups and the state. 
 
@@ -16,11 +16,11 @@ Much of my work focuses on displacement, property rights inequality and survivin
 I am thankful to so many people for participating in my research. I am grateful for the support of The National Science Foundation, The Norwegian Refugee Council, EGAP, ELRHA, Landesa, DfID, UNHCR, USAID, FID, J-PAL, IPA, The International Growth Centre, UCL, and Yale University. 
 
 My work has been published or is forthcoming in *PNAS*, *International Organization*, *The Journal of Conflict Resolution*, *The Journal of Politics*, *The British 
-Journal of Political Science*, *The Journal of Peace Research*, and *The 
-American Political Science Review*.
+Journal of Political Science*, *The Journal of Peace Research*, *The 
+American Political Science Review*, *The Journal of the European Economic Association*, *World Development*, and *Perspectives on Politics*.
 
 
-[Please find a recent CV here](/cv/Hartman_CV_2026_apr.pdf) and check out some of my projects below and on the project page. 
+[Please find a recent CV here](/cv/Hartman_CV_2026_dec.pdf) and check out some of my projects below and on the project page. 
 
 {{< projects-grid cols="2" >}}
 
